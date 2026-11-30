@@ -439,3 +439,19 @@ empleado.ventas - empleado.meta >= 30000
 **Key learning:** `some()` returns true when at least one element matches a condition, while `every()` returns true only when all elements match it.
 
 **Status:** Completed
+
+#### Day 16 - Department Analysis and Sorting
+
+**Topics Covered:**
+- Arrow functions
+- `filter()` to select active employees by department
+- `reduce()` to calculate total salaries and find the highest salary
+- `length` to count employees
+- Average salary calculation using the ternary operator
+- `map()` to extract employee names
+- `every()` to validate salary conditions
+- `sort()` to order employees by salary in descending order
+- Array sorting and comparison functions
+
+**Key Learning:**
+Learned how to combine multiple array methods to analyze employee data, validate conditions, and sort results from highest to lowest salary.
