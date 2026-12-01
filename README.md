@@ -453,5 +453,23 @@ empleado.ventas - empleado.meta >= 30000
 - `sort()` to order employees by salary in descending order
 - Array sorting and comparison functions
 
-**Key Learning:**
-Learned how to combine multiple array methods to analyze employee data, validate conditions, and sort results from highest to lowest salary.
+**Key Learning:** Learned how to combine multiple array methods to analyze employee data, validate conditions, and sort results from highest to lowest salary.
+
+**Status:** Completed
+
+#### Day 17 - Employee Performance Analysis
+
+**Topics Covered:**
+- Arrow functions
+- `filter()` to select active employees by department
+- `reduce()` to calculate total sales and find maximum sales
+- `length` to count active employees
+- Average sales calculation using the ternary operator
+- `map()` to extract employee names
+- `sort()` to rank employees by sales in descending order
+- `find()` to search for employees by name and maximum sales
+- Combining multiple array methods
+
+**Key Learning:** Learned how to combine array methods to analyze employee performance, calculate sales statistics, rank employees, and retrieve specific employee objects using previously calculated values.
+
+**Status:** Completed
