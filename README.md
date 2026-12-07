@@ -473,3 +473,20 @@ empleado.ventas - empleado.meta >= 30000
 **Key Learning:** Learned how to combine array methods to analyze employee performance, calculate sales statistics, rank employees, and retrieve specific employee objects using previously calculated values.
 
 **Status:** Completed
+
+#### Day 18 - Employee Salary Analysis
+
+**Topics Covered:**
+- Arrow functions
+- `filter()` to select active employees
+- `reduce()` to calculate total salaries
+- `length` to count employees
+- Average salary calculation
+- `map()` to extract employee names
+- `some()` to check if at least one employee meets a condition
+- `sort()` to rank employees by salary in descending order
+- `includes()` to check whether an array contains a value
+- Combining multiple array methods
+
+**Key Learning:**
+Learned how to combine array methods to analyze employee salaries, filter departments, validate conditions, and organize employees by salary.
