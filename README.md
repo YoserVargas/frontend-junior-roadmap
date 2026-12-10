@@ -490,3 +490,20 @@ empleado.ventas - empleado.meta >= 30000
 
 **Key Learning:**
 Learned how to combine array methods to analyze employee salaries, filter departments, validate conditions, and organize employees by salary.
+
+#### Day 19 - Department Performance Report
+
+**Topics Covered:**
+- Arrow functions
+- `filter()` to select active employees
+- `map()` to iterate through departments and generate reports
+- `Set` to obtain unique department names
+- Spread operator (`...`) to convert a Set into an array
+- `filter()` inside `map()` to select employees by department
+- `reduce()` to calculate total salaries and sales
+- `length` to count employees in each department
+- Ternary operator to calculate average salaries safely
+- Returning structured objects for each department
+
+**Key Learning:**
+Learned how to combine `map()`, `filter()`, and `reduce()` to generate dynamic reports for multiple departments, calculating employee counts, total salaries, average salaries, and total sales.
